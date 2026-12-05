@@ -1,0 +1,8 @@
+{
+  "pullRequest": "https://github.com/microsoft/garnet/pull/1825",
+  "repository": "https://github.com/yuseok-kim-edushare/garnet.git",
+  "branch": "yuseok-kim/graceful_shutdown-v2",
+  "port": 6379,
+  "bind": "127.0.0.1",
+  "why": "Draft, confirmation tokens, and the request-id ledger live in localhost Garnet. This branch quiesces, drains connections, then commits the AOF on SIGINT/SIGTERM so that store survives a process restart. Upstream Garnet does not."
+}
